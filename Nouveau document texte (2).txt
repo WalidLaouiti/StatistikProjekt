@@ -1,0 +1,12 @@
+
+UPDATE quran_rasm_imlai
+SET aya = REPLACE(aya, aya, aya+75)
+WHERE sura = '9';
+
+UPDATE quran_rasm_imlai
+SET sura = REPLACE(sura, sura, '8')
+WHERE sura = '9';
+
+UPDATE quran_rasm_imlai
+SET sura = REPLACE(sura, sura, sura-1)
+WHERE sura >= 10;
